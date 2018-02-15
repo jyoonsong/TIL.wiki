@@ -387,4 +387,26 @@ end
   </div> <!-- create 전에 -->
   ```
 
+<br>
+
+#### 4.3. `feeds/new.erb`
+
+- card 복붙
+  - `mdl-card—title`하나만 사용
+- form 복붙
+- submit button 복붙
+- grid 적용
+  - card : `mdl-cell mdl-cell--12-col-phone mdl-cell--8-col-tablet mdl-cell--6-col-desktop mdl-cell--3-offset-desktop`
+  - form : `mdl-cell mdl-cell--12-col`
+  - 제목/내용, 서브밋 : `mdl-cell mdl-cell--8-col-desktop mdl-cell--2-offset-desktop mdl-cell--6-col-tablet mdl-cell--1-offset-tablet`
+
+
+
+
+<br>
+
+#### 4.4. `sessions`
+
+4.3.과 유사
+
   ​
