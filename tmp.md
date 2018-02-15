@@ -332,7 +332,7 @@ end
   - **목록** 
     - **List**로 작성
     - current_user가 쓴 댓글이면 **delete** 표시
-    - **margin, padding 조정**
+    - **margin, padding 조정** - custom.scss에서도
   - **작성**
     - **form** 복붙 https://getmdl.io/components/index.html#textfields-section 후 name, id, for 맞춰주기
     - **grid** 복붙 https://getmdl.io/components/index.html#layout-section/grid 후 정리. 안쪽 그리드는 spacing 안생기도록 조정.
@@ -399,6 +399,7 @@ end
   - card : `mdl-cell mdl-cell--12-col-phone mdl-cell--8-col-tablet mdl-cell--6-col-desktop mdl-cell--3-offset-desktop`
   - form : `mdl-cell mdl-cell--12-col`
   - 제목/내용, 서브밋 : `mdl-cell mdl-cell--8-col-desktop mdl-cell--2-offset-desktop mdl-cell--6-col-tablet mdl-cell--1-offset-tablet`
+- margin 및 padding 조정
 
 
 
