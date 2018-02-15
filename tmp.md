@@ -315,3 +315,76 @@ end
 
 #### 4.2. `feeds/index.erb`
 
+- comment로 윤곽 잡으며 정리
+
+- **Card** - 복붙 및 정리 https://getmdl.io/components/index.html#cards-section
+
+- **글내용 및 정보**
+
+  - application.erb로부터 **User List 부분 복붙**
+  - **user/created_at 정리** - 이때 `f.created_at.strftime("%Y-%m-%d")` 으로 예쁘게 포맷.
+  - **margin, padding 조정** - helper classes(h5bp.scss)를 이용
+  - **title/content 정리** - Typography 참고해서 title에 클래스 적용.
+
+- **댓글**
+
+  - **더보기버튼** - 원래 있던 버튼에서 글자만 바꿔주기
+  - **목록** 
+    - **List**로 작성
+    - current_user가 쓴 댓글이면 **delete** 표시
+    - **margin, padding 조정**
+  - **작성**
+    - **form** 복붙 https://getmdl.io/components/index.html#textfields-section 후 name, id, for 맞춰주기
+    - **grid** 복붙 https://getmdl.io/components/index.html#layout-section/grid 후 정리. 안쪽 그리드는 spacing 안생기도록 조정.
+    - **button** 복붙 https://getmdl.io/components/index.html#buttons-section (색상 primary로 변경하고 custom css로 위치 이동. 이때 ~ 선택자 설명하기)
+    - **margin, padding 조정**
+
+- **도구모음**
+
+  - if/else문 추가 - 내 글일 때와 타인 글일 때
+  - 내 글일 때
+    - 수정, 삭제 - 클래스 그대로 입히기, 아이콘 찾기
+  - 타인 글일 때
+    - 팔로우, 좋아요 - 클래스 그대로 입히기, 아이콘 찾기
+    - `mdl-color-text--grey-500` 와 `mdl-color-text—accent`로 색상 바꿔주기
+
+- **글쓰기** 
+
+  - fab button 복붙 https://getmdl.io/components/index.html#buttons-section
+  - Custom css로 fix해주기
+
+- **정렬** 
+
+  - 묻지도 따지지도 말고 `appication.js`에 JS 추가
+
+  ```js
+  // init Masonry
+  if (document.querySelector(".js-grid")) {
+    let msnry = new Masonry( '.js-grid', {
+      itemSelector: '.mdl-card',
+      columnWidth: '.js-grid-sizer',
+      gutter: '.js-gutter-sizer',
+      percentPosition: true,
+      horizontalOrder: true,
+      stagger: 30,
+      // nicer reveal transition
+      visibleStyle: { transform: 'translateY(0)', opacity: 1 },
+      hiddenStyle: { transform: 'translateY(100px)', opacity: 0 },
+    });
+    setTimeout( function() {
+      msnry.layout();
+    }, 100 );
+  };
+  ```
+
+  - 묻지도 따지지도 말고 `index.erb`에 아래 네 줄 추가
+
+  ```erb
+  <div class="js-grid">
+    <div class="js-grid-sizer"></div>
+    <div class="js-gutter-sizer"></div>
+    ...
+  </div> <!-- create 전에 -->
+  ```
+
+  ​
