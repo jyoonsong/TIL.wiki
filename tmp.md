@@ -100,14 +100,14 @@ document.addEventListener("turbolinks:load", function() {
   3. 로그인 회원가입 링크 헬퍼 `mdl-navigation` - `mdl-layout--large-screen-only` 빼주기
   4. `yield` 추가
 
-```erb
-<!-- 1. 색상 추가 -->
+```diff
++ <!-- 1. 색상 추가 -->
 <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
   <header class="mdl-layout__header">
     <div class="mdl-layout__header-row">
       <span class="mdl-layout-title">Title</span>
       <div class="mdl-layout-spacer"></div>
-      <nav class="mdl-navigation mdl-layout--large-screen-only"> <!-- 2. 숨김 해제 -->
++     <nav class="mdl-navigation mdl-layout--large-screen-only"> <!-- 2. 숨김 해제 -->
         <a class="mdl-navigation__link" href="">Link</a>
         <a class="mdl-navigation__link" href="">Link</a>
         <a class="mdl-navigation__link" href="">Link</a>
@@ -129,16 +129,16 @@ document.addEventListener("turbolinks:load", function() {
   4. 사용자 드롭다운 메뉴 추가 https://getmdl.io/components/index.html#menus-section (아이콘, id=for)
   5. `yield` 추가
 
-```erb
+```diff
 <% if !user_signed_in? %>
 <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">... <!-- 닫지 말 것 -->
 <% else %>
 <div class="mdl-layout mdl-js-layout mdl-layout--fixed-drawer mdl-layout--fixed-header">
-  <header class="mdl-layout__header"> <!-- 1. waterfall 추가 -->
++ <header class="mdl-layout__header"> <!-- 1. waterfall 추가 -->
     <div class="mdl-layout__header-row">
-      <!-- 2. 타이틀 추가 -->
++     <!-- 2. 타이틀 추가 -->
       <div class="mdl-layout-spacer"></div>
-      <!-- 2. 지운다 -->
++     <!-- 2. 지운다 -->
       <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable
                   mdl-textfield--floating-label mdl-textfield--align-right">
         <label class="mdl-button mdl-js-button mdl-button--icon"
@@ -150,8 +150,8 @@ document.addEventListener("turbolinks:load", function() {
                  id="fixed-header-drawer-exp">
         </div>
       </div>
-      <!-- 2. 지운다 end -->
-      <!-- 3. 사용자 드롭다운 메뉴 추가 -->
++     <!-- 2. 지운다 end -->
++     <!-- 3. 사용자 드롭다운 메뉴 추가 -->
     </div>
   </header>...
 ```
@@ -169,17 +169,17 @@ def current_class?(test_path)
 end
 ```
 
-```erb
+```diff
 <div class="mdl-layout__drawer">
-  <span class="mdl-layout-title">Title</span> <!-- 0. title 고치기 -->
++ <span class="mdl-layout-title">Title</span> <!-- 0. title 고치기 -->
   <nav class="mdl-navigation">
-    <a class="mdl-navigation__link" href="">Link</a> <!-- 1. 링크 헬퍼 적용 -->
++   <a class="mdl-navigation__link" href="">Link</a> <!-- 1. 링크 헬퍼 적용 -->
     <a class="mdl-navigation__link" href="">Link</a>
     <a class="mdl-navigation__link" href="">Link</a>
     <a class="mdl-navigation__link" href="">Link</a>
   </nav>
-  <!-- 2. mdl-navigation 하나 더 추가 -->
-  <!-- 3. 제목 달고 유저 수 출력 -->
++ <!-- 2. mdl-navigation 하나 더 추가 -->
++ <!-- 3. 제목 달고 유저 수 출력 -->
 </div>
 ```
 
@@ -190,24 +190,24 @@ end
   4. 자기 자신일 경우 : if/else문 추가 => 복붙(two line) => 팔로잉 팔로워 수 표시 => 팔로우는 없애기
   5. (선택) overflow 이용해서 첫번째 mdl-navigation은 fixed로 만들기
 
-```erb
-<div class="demo-list-action mdl-list"> <!-- demo 클래스는 지워주자 -->
-  <!-- 1. User.all.each do |u| -->
-  <!-- 3. if u == current_user -->
-  <div class="mdl-list__item"> <!-- 3. mdl-list__item--two-line -->
+```diff
++ <div class="demo-list-action mdl-list"> <!-- demo 클래스는 지워주자 -->
++ <!-- 1. User.all.each do |u| -->
++ <!-- 3. if u == current_user -->
++  <div class="mdl-list__item"> <!-- 3. mdl-list__item--two-line -->
     <span class="mdl-list__item-primary-content"> 
       <i class="material-icons mdl-list__item-avatar">person</i>
-      <span>Bryan Cranston</span> <!-- 1. u.name -->
-      <span class="mdl-list__item-sub-title">62 Episodes</span> <!-- 3. 팔로잉 팔로워 수 -->
++     <span>Bryan Cranston</span> <!-- 1. u.name -->
++     <span class="mdl-list__item-sub-title">62 Episodes</span> <!-- 3. 팔로잉 팔로워 수 -->
     </span>
   </div>
-  <!-- 3. else -->
++ <!-- 3. else -->
   <div class="mdl-list__item">
     <span class="mdl-list__item-primary-content">
       <i class="material-icons mdl-list__item-avatar">person</i>
-      <span>Aaron Paul</span> <!-- 1. u.name -->
++     <span>Aaron Paul</span> <!-- 1. u.name -->
     </span>
-    <!-- 2. if current_user.followings.include? u / else colorless version -->
++   <!-- 2. if current_user.followings.include? u / else colorless version -->
     <a class="mdl-list__item-secondary-action" href="#"><i class="material-icons">star</i></a>
   </div>
 </div>
