@@ -189,7 +189,7 @@ CSS의 C가 Cascading이라면, 두 S는 StyleSheet를 말한다. 즉 CSS는 Pro
 
 ### 1단계 - MDL(Material Design Lite) 붙이기
 
-- [MDL 다운로드 받기]() - `bower` 또는 `npm`으로 다운로드 받을 수도 있지만, 오늘 사용할 녀석은 학습을 위해 scss파일 상태로 바꾸어놓았기 때문에 반드시 이 링크에서 다운받도록 하자.
+- **[MDL 다운로드 받기](https://drive.google.com/file/d/1BkKgld3gwMF3QkvKVlOMZQLbAz8If57q/view?usp=sharing)** - `bower` 또는 `npm`으로 다운로드 받을 수도 있지만, 오늘 사용할 녀석은 학습을 위해 scss파일 상태로 바꾸어놓았기 때문에 반드시 이 링크에서 다운받도록 하자. 오늘 SASS를 익힌 이후로는 선호하는 package manager를 사용해서 간편하게 붙이면 된다.
 
 - **SCSS** - 테스트용이었던 `test` 디렉토리와 를 지워주고 다운 받은 base, layout, components, forms 폴더를 `app/assets/stylesheets` 로 옮겨준다. `main.scss`도 다운로드 받은 것으로 바꿔준다.
 
@@ -244,7 +244,7 @@ CSS의 C가 Cascading이라면, 두 S는 StyleSheet를 말한다. 즉 CSS는 Pro
 
 ### 6단계 - Homework
 
-`events` 의 페이지들을 꾸며보자. 6-style-class 브랜치를 풀하고 시작하면 된다. (혹은 6. Set up for homework 커밋의 수정사항 참고해도 된다)
+`events` 의 페이지들을 꾸며보자. 6-style-class 브랜치를 풀하고 시작하면 된다. (혹은 6. Set up for homework 커밋의 수정사항 참고)
 
 <br>
 
@@ -257,15 +257,35 @@ CSS의 C가 Cascading이라면, 두 S는 StyleSheet를 말한다. 즉 CSS는 Pro
   - [H5BP](https://github.com/h5bp/html5-boilerplate) - HTML5 Boilerplate(표준 템플릿)
   - [The truth about multiple h1 tags](https://webdesign.tutsplus.com/articles/the-truth-about-multiple-h1-tags-in-the-html5-era--webdesign-16824) - h1는 페이지 당 하나만
   - [Metatags.org](https://www.metatags.org/meta_http_equiv_imagetoolbar) - 메타태그 상세 설명.
+  - [Markup Validator](http://validator.w3.org/) - 웹 표준 체크
 - **Design**
   - [Material Design](https://material.io/guidelines) - 공식 가이드라인.
   - [Material Color Tool](https://www.materialui.co/colors) - Material Color Palette
   - [Behance](https://www.behance.net)와 [Dribbble](https://dribbble.com) - 대표적인 디자이너 포트폴리오 사이트. Behance가 커뮤니티 자체는 더 크지만, Dribbble이 초대받아야 한다는 진입장벽이 존재해서 그런지 더 매니악하다.
   - [Grabient](https://uigradients.com) - 개인적으로 그라디언트 사이트들 중 가장 예쁨
-- **CSS3 및 SASS/SCSS**
+  - [Spoqa Han Sans](https://spoqa.github.io/spoqa-han-sans/en-US/) - 한글 웹 폰트 추천
+  - [Unsplash](https://unsplash.com) - hero에 쓰기 좋은 무료 고화질 이미지
+  - [Awwwards](https://awwwards.com) - FWA와 함께 웹디자인 대회의 양대산맥
+- **CSS3 & SASS/SCSS**
   - [Preprocessors](http://csspre.com/) - 프리프로세서 비교 및 컴파일
   - [Sass Functions](http://sass-lang.com/documentation/Sass/Script/Functions.html) - Sass에서 기본 제공하는 메소드들
-- **브라우저 호환성**
+  - [A Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) - CSS3 Flex 설명
+  - [Emmet](https://emmet.io/download/) - emmet없인 못살아
+  - [Unused CSS check](https://github.com/purifycss/purifycss) - 안 쓰인 CSS 청소하기.
+  - [Image Sprite](http://nuli.navercorp.com/sharing/fe/nmet) - 아이콘 처리에는 여러 가지 방법이 있는데, 그 중 Sprite 사용을 편하게 해주는 툴
+  - [CSS to Matrix](https://github.com/bcherny/css-to-matrix) - CSS 3d transform 가지고 놀 때 유용
+  - [5기 세미나 자료](https://drive.google.com/file/d/0B2vnd1HZ_rSWaHBmWDUxTno4eFU/view?usp=sharing)
+- **Cross-browser Compatibility**
   - [CanIUse](https://caniuse.com) - CSS 뿐만 아니라 HTML, ES6+ 등등 브라우저 호환성 관련된 모든 것을 가져다 놓음. 
   - [Modernizr](https://modernizr.com)
+- **Accessibility**
+  - [Lezhin Guideline](https://github.com/lezhin/accessibility) - 레진코믹스에서 따르고 있는 웹 접근성 가이드라인.
+- **기타**
+  - [GSAP](https://greensock.com/) - 가장 핫한 animation plugin. 그러나 일부 유료임 [예시](http://fff.cmiscm.com/)
+  - [Kute.js](http://thednp.github.io/kute.js/) - 유료인 GSAP의 SVGMorph 대체재
+  - [D3.js](https://github.com/d3/d3/wiki/Gallery) - data visualization 라이브러리
+  - [Three.js](https://threejs.org/) - 3D 그래픽 라이브러리 (webGL)
+  - [Codevember](http://codevember.xyz/) - 재밌는 코드 모음. 11월 한 달간 매일 주제가 주어짐. 
+  - [MDC for React](https://github.com/kradio3/react-mdc-web) - React와 쓸 수 있는 디자인 라이브러리 중 추천
+  - [Brackets](http://brackets.io/) - Adobe에서 내놓은 에디터. 느리고 무거운 것이 Adobe 답지만 웹디자인 작업할 때는 편리한 구석이 많다.
 
